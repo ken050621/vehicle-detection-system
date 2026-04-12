@@ -1,0 +1,9 @@
+torch
+torchvision
+streamlit
+opencv-python-headless
+numpy
+easyocr
+pillow-heif
+torchmetrics
+tqdm
